@@ -1,4 +1,4 @@
-import{r as B,j as G}from"./dependencies-B1LvSrD4.js";const wo=`#version 300 es
+import{r as B,j as G}from"./dependencies-HthE6qDa.js";const wo=`#version 300 es
 precision mediump float;
 
 layout(location = 0) in vec4 a_position;
